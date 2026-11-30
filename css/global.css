@@ -29,8 +29,8 @@
   box-sizing: border-box;
 }
 
-h1 {
-  color: var(--text-primary-color);
+body {
   font-family: "Montserrat", sans-serif;
-  font-weight: var(--title-weight);
+  font-weight: var(--text-weight);
+  color: var(--text-primary-color);
 }
