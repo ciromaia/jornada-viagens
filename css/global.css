@@ -16,6 +16,8 @@
   --text-primary-color: #222222;
   --text-secondary-color: #ffffff;
 
+  --primary-color: #8f0101;
+
   --title-weight: 700;
   --text-weight: 400;
   --menu-text-weight: 500;
@@ -32,5 +34,5 @@
 body {
   font-family: "Montserrat", sans-serif;
   font-weight: var(--text-weight);
-  color: var(--text-primary-color);
+  color: var(--primary-color);
 }
